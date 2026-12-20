@@ -60,14 +60,14 @@ details{margin-top:12px}summary{font-weight:600;min-height:44px;padding:10px 0;c
 #panel{left:8px;right:8px;top:auto;bottom:8px;width:auto;max-height:47dvh;padding:14px 16px}#panel h2{font-size:22px}.four{display:grid;grid-template-columns:1fr 1fr;gap:8px}.four .go{margin:0}.say{font-size:16px}}
 @media(min-width:761px){#panel{top:72px}}
 #bar{flex-wrap:wrap;max-width:calc(100vw - 32px)}@media(min-width:761px){#bar{max-width:calc(100vw - 400px)}}
-.seg{display:flex;background:var(--deep);border-radius:99px;padding:4px;flex:none}.seg button{padding:0 16px;border-radius:99px;font-weight:600;color:#fff}.seg [aria-pressed=true]{background:var(--o);color:#26190a}
+#set{padding:0 13px;display:flex;align-items:center}#panel .seg{margin:4px 0 18px}.seg button{flex:1;min-height:44px}.seg{display:flex;background:var(--deep);border-radius:99px;padding:4px;flex:none}.seg button{padding:0 16px;border-radius:99px;font-weight:600;color:#fff}.seg [aria-pressed=true]{background:var(--o);color:#26190a}
 #top,#how,h1,#prog{transition:color 1.6s,text-shadow 1.6s}body[data-look=day] :is(#top,#how){color:#3b2415}body[data-look=day] :is(h1,#prog,#how){text-shadow:none}#exit{color:#fff}
 @media(prefers-reduced-motion:reduce){#top,#how,h1,#prog{transition:none}}
 </style></head><body>
 <canvas id="c" tabindex="0" aria-label="3D map. Drag or use the arrow keys to turn. Hold Shift to move the map instead. Every stop is also listed under All stops."></canvas>
 <div id="labels"></div>
 <div id="top"><img src="logo.png" alt="" width="48" height="48"><div><h1>Step to Base</h1><p id="prog"></p></div><button id="exit" title="Leaves this site right away">Exit</button></div>
-<div id="bar"><div id="mode" role="group" aria-label="View"><button data-m="map" aria-pressed="true">Map</button><button data-m="look" aria-pressed="false">Look around</button></div><button class="pill" id="who">Character</button><div id="look" class="seg" role="group" aria-label="Colors"><button data-k="day">Day</button><button data-k="night">Night</button><button data-k="auto">Auto</button></div></div>
+<div id="bar"><div id="mode" role="group" aria-label="View"><button data-m="map" aria-pressed="true">Map</button><button data-m="look" aria-pressed="false">Look around</button></div><button class="pill" id="who">Character</button><button class="pill" id="set" aria-label="Settings" title="Settings"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M10.2 2h3.6l.5 2.7 1.7.7 2.3-1.5 2.5 2.5-1.5 2.3.7 1.7 2.7.5v3.6l-2.7.5-.7 1.7 1.5 2.3-2.5 2.5-2.3-1.5-1.7.7-.5 2.7h-3.6l-.5-2.7-1.7-.7-2.3 1.5-2.5-2.5 1.5-2.3-.7-1.7L1.300 14.500v-3.600l2.700-.5.7-1.700-1.500-2.300 2.500-2.500 2.300 1.500 1.700-.7zM12 8.500a3.500 3.500 0 1 0 0 7 3.500 3.500 0 0 0 0-7z"/></svg></button></div>
 <button id="hint" hidden></button>
 <section id="panel" aria-live="polite"></section>
 <button id="open" hidden>What do I need?</button>
@@ -113,7 +113,8 @@ function draw(){
   $('#prog').textContent=nd==ps.length?'Every stop is lit':`${nd} of ${ps.length} stops lit`;
   P.hidden=panel=='none';$('#open').hidden=panel!='none';
   let h='<button id="x" aria-label="Close">×</button>';
-  if(panel=='who'){const w=who();
+  if(panel=='set')h+='<h2>Settings</h2><h3>Map colors</h3><div class="seg" role="group" aria-label="Map colors">'+['day','night','auto'].map(k=>`<button data-k="${k}" aria-pressed="${k==document.body.dataset.look}">${k[0].toUpperCase()+k.slice(1)}</button>`).join('')+'</div>';
+  else if(panel=='who'){const w=who();
     h+=`<h2>Your character</h2><div class="two">${['dog','cat'].map(k=>`<button class="go" data-kind="${k}" aria-pressed="${w.kind==k}">${k=='dog'?'Dog':'Cat'}</button>`).join('')}</div>`+[['shirt','Shirt'],['pants','Pants'],['pack','Backpack']].map(([p,t])=>`<h3>${t}</h3><div class="row">${Object.entries(COL).map(([n,c])=>`<button data-wear="${p}" data-c="${c}" aria-label="${t}: ${n}" aria-pressed="${w[p]==c}"><i style="background:${c}"></i></button>`).join('')}</div>`).join('');
   }else if(panel=='stop'&&sel){
     h+=`<h2>${sel.n}</h2><p class="say">${sel.say}</p>`;
@@ -149,6 +150,7 @@ P.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;c
 P.addEventListener('change',e=>{const k=e.target.dataset.k;if(!k)return;const was=isDone(sel),shut=!open();e.target.checked?st.d[k]=1:delete st.d[k];save();const id=e.target.id;draw();document.getElementById(id)?.focus();
   if(!was&&isDone(sel))raise(sel);if(!was&&isDone(sel))toast(!next()?'You made it to home base.':shut&&open()?'Every stop is lit. The bridge to home base is open!':sel.n+' is lit.')});
 $('#open').onclick=()=>{panel='menu';draw()};
+$('#set').onclick=()=>{const w=panel=='who';panel='set';sel=null;draw();if(w){wide();size()}P.scrollTop=0;$('#x').focus()};
 $('#who').onclick=()=>{panel='who';sel=null;if(mode=='look')$('#mode [data-m=map]').click();draw();size();dress();meet();P.scrollTop=0};
 $('#mode').onclick=e=>{const m=e.target.dataset.m;if(!m)return;mode=m;$('#how').hidden=m=='look';if(m=='look'&&panel=='who'){panel='none';setTimeout(()=>{draw();size()})}for(const b of $('#mode').children)b.setAttribute('aria-pressed',b.dataset.m==m);
   if(m=='look'){const f=sel||next()||by.home;L.yaw=f.look??0;L.p=2;if(panel=='menu')panel='none'}else if(sel)face(sel);else wide();draw()};
@@ -462,8 +464,8 @@ const ink=dt=>{light3(dt);
   const hid=[];sc.traverse(o=>{if((o.material?.transparent||o.isSprite||o.isPoints)&&o.visible){hid.push(o);o.visible=false}});
   R.shadowMap.autoUpdate=false;sc.overrideMaterial=nm;R.setClearColor(0x8080ff,1);R.setRenderTarget(rtN);R.render(sc,cam);sc.overrideMaterial=null;for(const o of hid)o.visible=true;
   R.setClearColor(0,0);R.shadowMap.needsUpdate=true;R.setRenderTarget(rtC);R.render(sc,cam);R.setRenderTarget(null);R.render(flat2,cam2)};
-const sw=$('#look'),setLook=(k,now)=>{if(!names.includes(k))k='auto';pick3=k;from=[...W3];fade=0;if(now){names.forEach((n,i)=>W3[i]=+(n==k));fade=1}document.body.dataset.look=k;for(const b of sw.children)b.setAttribute('aria-pressed',b.dataset.k==k);try{localStorage.setItem('steptobase-look',k)}catch(e){}};
-sw.onclick=e=>{const k=e.target.closest('button')?.dataset.k;if(k&&k!=pick3)setLook(k)};{let k;try{k=localStorage.getItem('steptobase-look')}catch(e){}setLook(k,true)}
+const setLook=(k,now)=>{if(!names.includes(k))k='auto';pick3=k;from=[...W3];fade=0;if(now){names.forEach((n,i)=>W3[i]=+(n==k));fade=1}document.body.dataset.look=k;for(const b of P.querySelectorAll('[data-k]'))b.setAttribute('aria-pressed',b.dataset.k==k);try{localStorage.setItem('steptobase-look',k)}catch(e){}};
+P.addEventListener('click',e=>{const k=e.target.closest('button')?.dataset.k;if(k&&k!=pick3)setLook(k)});{let k;try{k=localStorage.getItem('steptobase-look')}catch(e){}setLook(k,true)}
 wide=()=>{const n=innerWidth<=760;V.yaw=near(V.yaw,0);V.t.set(12,-6,n?-21:-9);V.p=n?42:35;V.d=far()*(n?1.76:1.08)};
 draw();wide();requestAnimationFrame(frame);
 }else draw();
