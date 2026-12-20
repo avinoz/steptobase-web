@@ -377,7 +377,7 @@ document.fonts?.load('700 20px Barlow').catch(()=>{});
 const LOOK={
   auto:{top:'#5f579f',low:'#eeb3bd',ink:'#352c5f',line:.62,hemi:'#e4dcff',under:'#b9a8d8',hi:.74,sun:'#ffe6da',si:.36,pos:[45,56,38],bulb:'#ffd48a',sign:'#ffffff',me:'#ffffff',stars:.3,cool:0,glow:.4},
   day:{top:'#fdf5e3',low:'#f4d2a0',ink:'#3b2415',line:.82,hemi:'#fff6e2',under:'#b59a78',hi:.66,sun:'#ffe9c4',si:.62,pos:[48,62,30],bulb:'#f3e3bd',sign:'#fff3da',me:'#ffffff',stars:0,cool:0,glow:0},
-  night:{top:'#1f4470',low:'#2a1a45',ink:'#0c1533',line:.82,hemi:'#7fa6dc',under:'#31306a',hi:.6,sun:'#8fb0f0',si:.34,pos:[-40,62,34],bulb:'#ffe9a8',sign:'#8c9cc8',me:'#93a5d6',stars:1,cool:.5,glow:1}};
+  night:{top:'#1f4470',low:'#2a1a45',ink:'#0c1533',line:.82,hemi:'#7fa6dc',under:'#31306a',hi:.6,sun:'#8fb0f0',si:.34,pos:[-40,62,34],bulb:'#ffe9a8',sign:'#8c9cc8',me:'#fff0da',stars:1,cool:.5,glow:1}};
 for(const k in LOOK)for(const p of['top','low','ink','hemi','under','sun','bulb','sign','me'])LOOK[k][p]=C(LOOK[k][p]);
 const LATE={top:C('#8f7cc6'),low:C('#fbc6b0')};
 const SW={'#d99a5c':'#a8743f','#d9bfa6':'#b08a5c','#ffdf9e':'#e9c78c','#6db8a0':'#2f7a50','#82c7ac':'#398a58','#9ad6b8':'#479a62','#9ad3a8':'#86ab3a','#b3e0b0':'#9dbf4a','#86cbaa':'#418f62','#b58a86':'#774628','#ddaa8c':'#a4683a','#d09c80':'#935a30','#e6b899':'#b27743','#c99583':'#8d5733','#4a4580':'#3f3b4d',
@@ -429,9 +429,9 @@ for(const h of spin)if(!h.clock){const b=h.children[0];b.geometry=new T.ConeGeom
 const opt={minFilter:T.LinearFilter,magFilter:T.LinearFilter,stencilBuffer:true},inked=R.capabilities.isWebGL2,rtC=inked&&new T.WebGLMultisampleRenderTarget(4,4,opt),rtN=new T.WebGLRenderTarget(4,4,{minFilter:T.NearestFilter,magFilter:T.NearestFilter});
 if(inked)rtC.samples=4;rtN.depthTexture=new T.DepthTexture(4,4,T.UnsignedIntType);
 const nm=new T.MeshNormalMaterial({flatShading:true,side:T.DoubleSide});
-const U={c:{value:rtC&&rtC.texture},n:{value:rtN.texture},d:{value:rtN.depthTexture},px:{value:new T.Vector2()},w:{value:1},nf:{value:new T.Vector2()},top:{value:C('#fff')},low:{value:C('#fff')},ink:{value:C('#000')},stars:{value:0},asp:{value:1},cool:{value:0},line:{value:.8}};
+const U={c:{value:rtC&&rtC.texture},n:{value:rtN.texture},d:{value:rtN.depthTexture},px:{value:new T.Vector2()},w:{value:1},nf:{value:new T.Vector2()},top:{value:C('#fff')},low:{value:C('#fff')},ink:{value:C('#000')},stars:{value:0},asp:{value:1},cool:{value:0},line:{value:.8},sp:{value:new T.Vector4()}};
 const post=new T.Mesh(new T.PlaneGeometry(2,2),new T.ShaderMaterial({uniforms:U,depthTest:false,depthWrite:false,vertexShader:'varying vec2 u;void main(){u=uv;gl_Position=vec4(position.xy,0.,1.);}',fragmentShader:`
-uniform sampler2D c,n,d;uniform vec2 px,nf;uniform vec3 top,low,ink;uniform float w,stars,asp,cool,line;varying vec2 u;
+uniform sampler2D c,n,d;uniform vec2 px,nf;uniform vec3 top,low,ink;uniform float w,stars,asp,cool,line;uniform vec4 sp;varying vec2 u;
 float Z(vec2 p){float z=texture2D(d,p).x*2.-1.;return 2.*nf.x*nf.y/(nf.y+nf.x-z*(nf.y-nf.x));}
 vec3 N(vec2 p){return texture2D(n,p).xyz*2.-1.;}
 float hash(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
@@ -442,8 +442,10 @@ void main(){vec2 X=vec2(px.x*w,0.),Y=vec2(0.,px.y*w);float z=Z(u),a=Z(u+X),b=Z(u
  vec4 s=texture2D(c,u);vec3 bg=mix(low,top,smoothstep(0.,1.,u.y));
  vec2 q=u*vec2(asp,1.)*46.,id=floor(q),o=vec2(hash(id),hash(id+7.))*.7+.15;float st=step(.93,hash(id+3.))*smoothstep(.075,.02,length(fract(q)-o))*stars*smoothstep(.1,.6,u.y);
  bg+=st*.75;
+ // at night a soft spotlight follows the character: sp is its middle, its size and how far away they are
+ float lt=sp.z>0.?smoothstep(1.,.45,length((u-sp.xy)*vec2(asp,1.))/sp.z)*smoothstep(4.5,2.5,abs(z-sp.w))*s.a:0.;s.rgb=mix(s.rgb,min(s.rgb*vec3(1.22,1.12,.98),1.),lt*cool);
  float lum=dot(s.rgb,vec3(.3,.59,.11)),warm=smoothstep(.02,.28,s.r-s.b)*smoothstep(.42,.75,s.r);
- vec3 cold=vec3(.30,.92,1.14)*lum*1.35+vec3(.015,.035,.10);vec3 k=mix(s.rgb,cold,cool*(1.-warm)*(1.-.6*smoothstep(-.06,.01,s.r-s.g))*s.a)+bg*(1.-s.a);gl_FragColor=vec4(mix(k,ink,L*line),1.);}`}));post.frustumCulled=false;
+ vec3 cold=vec3(.30,.92,1.14)*lum*1.35+vec3(.015,.035,.10);vec3 k=mix(s.rgb,cold,(1.-.92*lt)*cool*(1.-warm)*(1.-.6*smoothstep(-.06,.01,s.r-s.g))*s.a)+bg*(1.-s.a);gl_FragColor=vec4(mix(k,ink,L*line),1.);}`}));post.frustumCulled=false;
 const flat2=new T.Scene();flat2.add(post);const cam2=new T.OrthographicCamera(-1,1,1,-1,0,1);
 /* W is how much of each scheme is showing. Picking another one slides the weights over, so light, color and shadow all move together. */
 let pick3='auto',from=[1,0,0],fade=1,rw=0,rh=0,slow=0;const names=['auto','day','night'],W3=[1,0,0],tmpC=new T.Color(),path3={};
@@ -466,6 +468,7 @@ const ink=dt=>{light3(dt);
   if(!inked){R.setClearColor(U.low.value.clone().lerp(U.top.value,.5),1);R.render(sc,cam);return}
   const dpr=R.getPixelRatio(),W=Math.round(w*dpr),Hh=Math.round(h*dpr);if(W!=rw||Hh!=rh){rw=W;rh=Hh;rtC.setSize(W,Hh);rtN.setSize(W,Hh);U.px.value.set(1/W,1/Hh);U.asp.value=W/Hh}
   const nr=mode=='map'?2:.1;if(cam.near!=nr){cam.near=nr;cam.updateProjectionMatrix()}U.w.value=Math.max(1,dpr*.62);U.nf.value.set(cam.near,cam.far);
+  {const p=at3.copy(me.position);p.y+=.7;p.applyMatrix4(cam.matrixWorldInverse);const far=-p.z,hi=2*far*Math.tan(cam.fov*Math.PI/360);if(me.visible&&far>.5){p.applyMatrix4(cam.projectionMatrix);U.sp.value.set(.5+p.x/2,.5+p.y/2,3.2/hi,far)}else U.sp.value.set(0,0,0,1)}
   const hid=[];sc.traverse(o=>{if((o.material?.transparent||o.isSprite||o.isPoints)&&o.visible){hid.push(o);o.visible=false}});
   R.shadowMap.autoUpdate=false;sc.overrideMaterial=nm;R.setClearColor(0x8080ff,1);R.setRenderTarget(rtN);R.render(sc,cam);sc.overrideMaterial=null;for(const o of hid)o.visible=true;
   R.setClearColor(0,0);R.shadowMap.needsUpdate=true;R.setRenderTarget(rtC);R.render(sc,cam);R.setRenderTarget(null);R.render(flat2,cam2)};
