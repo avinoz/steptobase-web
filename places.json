@@ -1,492 +1,1016 @@
 {
-  "checked": "2026-12-11",
+  "checked": "2026-12-29",
   "note": "Built only from public information. Every entry must be phone-checked before real youth use the app. Each place has its own checked date (yyyy-MM-dd): change it when you confirm that place. Change the top checked date whenever you publish a new copy, or phones will not take the update. Weekdays: 1 = Sunday ... 7 = Saturday. Times are 24h local.",
   "places": [
     {
       "id": "covenant-oakland",
       "name": "Covenant House California",
       "area": "Oakland",
-      "kinds": ["sleep", "dropin", "food", "health", "housing"],
+      "kinds": [
+        "sleep",
+        "dropin",
+        "food",
+        "health",
+        "housing"
+      ],
       "address": "200 Harrison St, Oakland, CA 94607",
-      "lat": 37.794702, "lon": -122.272280,
+      "lat": 37.794702,
+      "lon": -122.27228,
       "phone": "510-379-1010",
       "website": "https://covenanthousecalifornia.org",
       "checked": "2026-12-10",
       "open24h": true,
       "hoursText": "Shelter 24/7: walk in, no referral, free. Drop-in and housing sign-up Monday to Thursday, 12:30 to 4 pm. Call to check.",
-      "minAge": 18, "maxAge": 24,
-      "fosterOnly": false, "minorsOnly": false,
+      "minAge": 18,
+      "maxAge": 24,
+      "fosterOnly": false,
+      "minorsOnly": false,
       "about": "Shelter, showers, meals and support for young people 18 to 24 across Alameda County. LGBTQ+ friendly. Also the youth Coordinated Entry access point, which is how you get on youth housing lists. Ask for the Wellness Center."
     },
     {
       "id": "covenant-hayward",
       "name": "Covenant House California, Hayward",
       "area": "Hayward",
-      "kinds": ["sleep", "dropin", "food", "housing"],
-      "groups": ["survivor"],
+      "kinds": [
+        "sleep",
+        "dropin",
+        "food",
+        "housing"
+      ],
+      "groups": [
+        "survivor"
+      ],
       "address": "27211 Tyrrell Ave, Hayward, CA 94544",
-      "lat": 37.635769, "lon": -122.074369,
+      "lat": 37.635769,
+      "lon": -122.074369,
       "phone": "510-295-4030",
       "website": "https://covenanthousecalifornia.org",
       "checked": "2026-12-10",
       "open24h": true,
       "hoursText": "Shelter 24/7: walk in, no referral, free. Housing list sign-up: Monday, Thursday and Friday, 12:30 to 4 pm. Opened in 2026, so call to check.",
-      "minAge": 18, "maxAge": 24,
-      "fosterOnly": false, "minorsOnly": false,
+      "minAge": 18,
+      "maxAge": 24,
+      "fosterOnly": false,
+      "minorsOnly": false,
       "about": "About 30 beds for young people 18 to 24 in South County, including young people hurt by trafficking. Same support as the Oakland shelter."
     },
     {
       "id": "be-oakland",
       "name": "Beyond Emancipation (B:E)",
       "area": "Oakland",
-      "kinds": ["housing", "benefits", "jobs"],
-      "website": "https://www.b-e.org",
-      "checked": "2026-12-10",
+      "kinds": [
+        "housing",
+        "benefits",
+        "jobs"
+      ],
+      "website": "https://beyondemancipation.org",
+      "checked": "2026-12-29",
       "open24h": false,
-      "hoursText": "Hours not listed. See their website.",
-      "minAge": 14, "maxAge": 26,
-      "fosterOnly": true, "minorsOnly": false,
-      "about": "Housing help, THP+ host homes, Foster Youth to Independence vouchers and job support for current and former foster or probation youth with a tie to Alameda County."
+      "hoursText": "Call to check hours (Hegenberger office: 510-667-7694), or see their website.",
+      "minAge": 14,
+      "maxAge": 26,
+      "fosterOnly": true,
+      "minorsOnly": false,
+      "about": "Housing help, THP+ host homes, Foster Youth to Independence vouchers and job support for current and former foster or probation youth with a tie to Alameda County.",
+      "phone": "510-980-9010",
+      "address": "343 19th St, 2nd Floor, Oakland, CA 94612",
+      "lat": 37.80758,
+      "lon": -122.26658
     },
     {
       "id": "first-place-oakland",
       "name": "First Place for Youth",
       "area": "Oakland",
-      "kinds": ["housing"],
-      "website": "https://firstplaceforyouth.org",
-      "checked": "2026-12-10",
+      "kinds": [
+        "housing"
+      ],
+      "website": "https://www.firstplaceforyouth.org",
+      "checked": "2026-12-29",
       "open24h": false,
-      "hoursText": "Hours not listed. See their website.",
-      "minAge": 16, "maxAge": 24,
-      "fosterOnly": true, "minorsOnly": false,
-      "about": "Housing and support for young people in or leaving foster care."
+      "hoursText": "Call to check hours, or apply through their website.",
+      "minAge": 16,
+      "maxAge": 24,
+      "fosterOnly": true,
+      "minorsOnly": false,
+      "about": "Housing and support for young people in or leaving foster care.",
+      "phone": "510-272-0979",
+      "address": "426 17th St, Suite 100, Oakland, CA 94612",
+      "lat": 37.80638,
+      "lon": -122.26982
     },
     {
       "id": "hac-berkeley",
       "name": "Homeless Action Center, Berkeley",
       "area": "Berkeley",
-      "kinds": ["benefits", "legal"],
+      "kinds": [
+        "benefits",
+        "legal"
+      ],
       "address": "2150 Dwight Way, Berkeley, CA",
-      "lat": 37.863892, "lon": -122.265864,
+      "lat": 37.863892,
+      "lon": -122.265864,
       "phone": "510-540-0878",
       "website": "https://homelessactioncenter.org",
       "checked": "2026-12-10",
       "open24h": false,
       "hoursText": "Walk-ins Monday to Thursday, 1 to 5 pm.",
-      "schedule": [{"days": [2, 3, 4, 5], "open": "13:00", "close": "17:00"}],
-      "minAge": 18, "maxAge": 120,
-      "fosterOnly": false, "minorsOnly": false,
+      "schedule": [
+        {
+          "days": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "open": "13:00",
+          "close": "17:00"
+        }
+      ],
+      "minAge": 18,
+      "maxAge": 120,
+      "fosterOnly": false,
+      "minorsOnly": false,
       "about": "Free help applying for and keeping CalFresh, Medi-Cal, General Assistance and SSI. Serves unhoused and disabled people in Alameda County."
     },
     {
       "id": "hac-oakland",
       "name": "Homeless Action Center, West Oakland",
       "area": "Oakland",
-      "kinds": ["benefits", "legal"],
+      "kinds": [
+        "benefits",
+        "legal"
+      ],
       "address": "2601 San Pablo Ave, Oakland, CA",
-      "lat": 37.817295, "lon": -122.275805,
+      "lat": 37.817295,
+      "lon": -122.275805,
       "phone": "510-695-2260",
       "website": "https://homelessactioncenter.org",
       "checked": "2026-12-10",
       "open24h": false,
       "hoursText": "Walk-ins Monday to Thursday, 1 to 5 pm.",
-      "schedule": [{"days": [2, 3, 4, 5], "open": "13:00", "close": "17:00"}],
-      "minAge": 18, "maxAge": 120,
-      "fosterOnly": false, "minorsOnly": false,
+      "schedule": [
+        {
+          "days": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "open": "13:00",
+          "close": "17:00"
+        }
+      ],
+      "minAge": 18,
+      "maxAge": 120,
+      "fosterOnly": false,
+      "minorsOnly": false,
       "about": "Free help applying for and keeping CalFresh, Medi-Cal, General Assistance and SSI."
     },
     {
       "id": "baylegal",
       "name": "Bay Area Legal Aid",
       "area": "Oakland",
-      "kinds": ["legal", "benefits"],
+      "kinds": [
+        "legal",
+        "benefits"
+      ],
       "address": "1735 Telegraph Ave, Oakland, CA",
-      "lat": 37.807404, "lon": -122.270316,
+      "lat": 37.807404,
+      "lon": -122.270316,
       "phone": "800-551-5554",
       "website": "https://baylegal.org",
       "checked": "2026-12-10",
       "open24h": false,
       "hoursText": "Advice line on weekdays. Call to check hours.",
-      "minAge": 18, "maxAge": 120,
-      "fosterOnly": false, "minorsOnly": false,
+      "minAge": 18,
+      "maxAge": 120,
+      "fosterOnly": false,
+      "minorsOnly": false,
       "about": "Free legal help, including when benefits are cut off or denied. Young people can call the Youth Justice line: 510-250-5277."
-    },
-    {
-      "id": "dreamcatcher",
-      "name": "DreamCatcher Youth Services",
-      "area": "Oakland",
-      "kinds": ["dropin"],
-      "address": "583 5th St, Oakland, CA",
-      "lat": 37.799298, "lon": -122.278458,
-      "phone": "510-379-0929",
-      "website": "https://covenanthousecalifornia.org",
-      "checked": "2026-12-10",
-      "open24h": false,
-      "hoursText": "Looks closed. In December 2026 its own page said so. Don't go there. Call Phoenix Rising (ages 12 to 17, 888-339-7233), 211 or the National Runaway Safeline (1-800-786-2929).",
-      "minAge": 13, "maxAge": 18,
-      "fosterOnly": false, "minorsOnly": true,
-      "about": "This was a shelter and drop-in for teens 13 to 18. It looks closed now."
     },
     {
       "id": "ssa-alameda",
       "name": "Alameda County Social Services",
       "area": "All of Alameda County",
-      "kinds": ["benefits", "food", "health"],
+      "kinds": [
+        "benefits",
+        "food",
+        "health"
+      ],
       "phone": "888-999-4772",
       "website": "https://benefitscal.com",
       "checked": "2026-12-10",
       "open24h": false,
       "hoursText": "Phone line on weekdays. Apply online any time at BenefitsCal.",
-      "minAge": 18, "maxAge": 120,
-      "fosterOnly": false, "minorsOnly": false,
+      "minAge": 18,
+      "maxAge": 120,
+      "fosterOnly": false,
+      "minorsOnly": false,
       "about": "The county office for CalFresh (food money) and Medi-Cal (health coverage). You can apply on your phone at BenefitsCal and do the interview by phone."
     },
     {
       "id": "food-bank",
       "name": "Alameda County Community Food Bank helpline",
       "area": "All of Alameda County",
-      "kinds": ["food", "benefits"],
+      "kinds": [
+        "food",
+        "benefits"
+      ],
       "phone": "800-870-3663",
       "website": "https://www.accfb.org",
-      "checked": "2026-12-10",
+      "checked": "2026-12-29",
       "open24h": false,
-      "hoursText": "Call to find a free food pantry or meal near you.",
-      "minAge": 0, "maxAge": 120,
-      "fosterOnly": false, "minorsOnly": false,
-      "about": "Finds free groceries and meals near you, and can help with CalFresh."
+      "hoursText": "Monday to Friday, 9 am to 4 pm. Call to find a free food pantry or meal near you.",
+      "minAge": 0,
+      "maxAge": 120,
+      "fosterOnly": false,
+      "minorsOnly": false,
+      "about": "Finds free groceries and meals near you, and can help with CalFresh.",
+      "schedule": [
+        {
+          "days": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "open": "09:00",
+          "close": "16:00"
+        }
+      ]
     },
     {
       "id": "dmv-id",
       "name": "California DMV (free ID)",
       "area": "DMV offices in the county",
-      "kinds": ["id"],
+      "kinds": [
+        "id"
+      ],
       "website": "https://www.dmv.ca.gov",
       "checked": "2026-12-10",
       "open24h": false,
       "hoursText": "Book an appointment online.",
-      "minAge": 0, "maxAge": 120,
-      "fosterOnly": false, "minorsOnly": false,
+      "minAge": 0,
+      "maxAge": 120,
+      "fosterOnly": false,
+      "minorsOnly": false,
       "about": "A state ID card is free if you are experiencing homelessness. Bring a DL 933 form signed by a shelter or homeless service worker, plus proof of who you are."
     },
     {
       "id": "our-space-hayward",
       "name": "Our Space (Side by Side)",
       "area": "Hayward",
-      "kinds": ["dropin", "food", "health", "jobs"],
-      "groups": ["lgbtq", "trans"],
+      "kinds": [
+        "dropin",
+        "food",
+        "health",
+        "jobs"
+      ],
+      "groups": [
+        "lgbtq",
+        "trans"
+      ],
       "address": "22245 Main St, Hayward, CA",
-      "lat": 37.676661, "lon": -122.086554,
+      "lat": 37.676661,
+      "lon": -122.086554,
       "phone": "510-727-9401",
       "website": "https://sidebysideyouth.org",
       "checked": "2026-12-10",
       "open24h": false,
       "hoursText": "Drop-in Monday to Friday, 9:30 am to 5 pm.",
-      "schedule": [{"days": [2, 3, 4, 5, 6], "open": "09:30", "close": "17:00"}],
-      "minAge": 13, "maxAge": 24,
-      "fosterOnly": false, "minorsOnly": false,
+      "schedule": [
+        {
+          "days": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "open": "09:30",
+          "close": "17:00"
+        }
+      ],
+      "minAge": 13,
+      "maxAge": 24,
+      "fosterOnly": false,
+      "minorsOnly": false,
       "about": "A drop-in just for LGBTQ+ young people. Gender-affirming clothing closet, food pantry, case management, therapy and paid youth leadership jobs. Not a shelter."
     },
     {
       "id": "oakland-lgbtq-center",
       "name": "Oakland LGBTQ Community Center",
       "area": "Oakland",
-      "kinds": ["dropin", "health"],
-      "groups": ["lgbtq", "trans"],
+      "kinds": [
+        "dropin",
+        "health"
+      ],
+      "groups": [
+        "lgbtq",
+        "trans"
+      ],
       "address": "3207 Lakeshore Ave, Oakland, CA",
-      "lat": 37.810369, "lon": -122.245855,
+      "lat": 37.810369,
+      "lon": -122.245855,
       "phone": "510-882-2286",
       "website": "https://oaklandlgbtqcenter.org",
       "checked": "2026-12-10",
       "open24h": false,
       "hoursText": "Call to check youth drop-in hours.",
-      "minAge": 13, "maxAge": 120,
-      "fosterOnly": false, "minorsOnly": false,
+      "minAge": 13,
+      "maxAge": 120,
+      "fosterOnly": false,
+      "minorsOnly": false,
       "about": "LGBTQ+ center with a youth group (Town Youth Club), trans support and HIV care. Not a shelter."
     },
     {
       "id": "pacific-center",
       "name": "Pacific Center: young adult LGBTQIA+ group",
       "area": "Berkeley",
-      "kinds": ["dropin", "health"],
-      "groups": ["lgbtq", "trans"],
+      "kinds": [
+        "health"
+      ],
+      "groups": [
+        "lgbtq",
+        "trans"
+      ],
       "address": "2130 Center St, Berkeley, CA",
-      "lat": 37.870225, "lon": -122.267044,
+      "lat": 37.870225,
+      "lon": -122.267044,
       "website": "https://www.pacificcenter.org",
-      "checked": "2026-12-10",
+      "checked": "2026-12-29",
       "open24h": false,
       "hoursText": "Wednesdays 6:30 to 8 pm. In person on the first Wednesday, on Zoom the other weeks. Email youngadult@pacificcenter.org for the link.",
-      "schedule": [{"days": [4], "open": "18:30", "close": "20:00"}],
-      "minAge": 18, "maxAge": 25,
-      "fosterOnly": false, "minorsOnly": false,
-      "about": "A free, peer-led support group for LGBTQIA+ young adults. Also low-cost therapy. Not a shelter."
+      "schedule": [
+        {
+          "days": [
+            4
+          ],
+          "open": "18:30",
+          "close": "20:00"
+        }
+      ],
+      "minAge": 18,
+      "maxAge": 25,
+      "fosterOnly": false,
+      "minorsOnly": false,
+      "about": "A free, peer-led support group for LGBTQIA+ young adults. Also low-cost therapy. Not a shelter.",
+      "phone": "510-548-8283"
     },
     {
       "id": "restorative-pathways",
       "name": "Restorative Pathways (was Ruby's Place)",
       "area": "Hayward and Oakland",
-      "kinds": ["sleep", "housing"],
-      "groups": ["survivor", "trans"],
+      "kinds": [
+        "sleep",
+        "housing"
+      ],
+      "groups": [
+        "survivor",
+        "trans"
+      ],
       "sms": "510-214-6331",
       "phone": "888-339-7233",
       "website": "https://restorativepathways.org",
       "checked": "2026-12-10",
       "open24h": true,
       "hoursText": "24/7 line. Young people can also text 510-214-6331. The youth home, Phoenix Rising, has its own text line: 510-224-3049.",
-      "minAge": 12, "maxAge": 120,
-      "fosterOnly": false, "minorsOnly": false,
+      "minAge": 12,
+      "maxAge": 120,
+      "fosterOnly": false,
+      "minorsOnly": false,
       "about": "Safe places to stay if you are escaping violence, abuse or trafficking. Has a youth home for ages 12 to 17 (Phoenix Rising) and House of Acceptance, housing for trans women who survived trafficking."
     },
     {
       "id": "misssey",
       "name": "MISSSEY",
       "area": "Oakland",
-      "kinds": ["housing"],
-      "groups": ["survivor"],
+      "kinds": [
+        "housing"
+      ],
+      "groups": [
+        "survivor"
+      ],
       "address": "1800 55th Ave, Oakland, CA",
-      "lat": 37.769745, "lon": -122.199643,
+      "lat": 37.769745,
+      "lon": -122.199643,
       "phone": "510-251-2070",
       "website": "https://misssey.org",
-      "checked": "2026-12-10",
+      "checked": "2026-12-29",
       "open24h": false,
-      "hoursText": "Call to check hours. Housing help: 510-224-4709 or housing@misssey.org.",
-      "minAge": 18, "maxAge": 26,
-      "fosterOnly": false, "minorsOnly": false,
+      "hoursText": "Call to check hours. Crisis line: 510-999-6884. Housing help: 510-224-4709 or housing@misssey.org.",
+      "minAge": 12,
+      "maxAge": 26,
+      "fosterOnly": false,
+      "minorsOnly": false,
       "about": "Housing help and support for young people who were sexually exploited or trafficked, or are escaping violence. Puts Black and BIPOC young women and gender-expansive youth first. Also works with younger teens."
     },
     {
       "id": "fvlc",
       "name": "Family Violence Law Center",
       "area": "Alameda County",
-      "kinds": ["legal"],
-      "groups": ["survivor"],
+      "kinds": [
+        "sleep",
+        "legal"
+      ],
+      "groups": [
+        "survivor"
+      ],
       "phone": "1-800-947-8301",
-      "checked": "2026-12-11",
+      "checked": "2026-12-29",
       "open24h": true,
       "hoursText": "24/7 crisis line, free. Call and they'll tell you where to go.",
-      "minAge": 0, "maxAge": 120,
-      "fosterOnly": false, "minorsOnly": false,
-      "about": "Help if you're getting away from abuse by family or a partner. An advocate can help you make a safety plan, find a safe place to stay, and learn about restraining orders."
+      "minAge": 0,
+      "maxAge": 120,
+      "fosterOnly": false,
+      "minorsOnly": false,
+      "about": "Help if you're getting away from abuse by family or a partner. An advocate can help you make a safety plan, find a safe place to stay, and learn about restraining orders.",
+      "website": "https://fvlc.org"
     },
     {
       "id": "dream-youth-clinic",
       "name": "Dream Youth Clinic (Roots)",
       "area": "Oakland",
-      "kinds": ["health"],
-      "groups": ["survivor"],
+      "kinds": [
+        "health"
+      ],
+      "groups": [
+        "survivor"
+      ],
       "address": "583 5th St, Suite A, Oakland, CA",
-      "lat": 37.799298, "lon": -122.278458,
+      "lat": 37.799298,
+      "lon": -122.278458,
       "phone": "510-839-0929",
       "website": "https://rootscommunityhealth.org",
       "checked": "2026-12-10",
       "open24h": false,
       "hoursText": "Monday to Thursday, 1 to 5 pm here. Also at Covenant House (200 Harrison St) Tuesday and Thursday, 1 to 5 pm. Press 3 when you call.",
-      "schedule": [{"days": [2, 3, 4, 5], "open": "13:00", "close": "17:00"}],
-      "minAge": 13, "maxAge": 24,
-      "fosterOnly": false, "minorsOnly": false,
+      "schedule": [
+        {
+          "days": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "open": "13:00",
+          "close": "17:00"
+        }
+      ],
+      "minAge": 13,
+      "maxAge": 24,
+      "fosterOnly": false,
+      "minorsOnly": false,
       "about": "Free health care for young people: STI and HIV testing, birth control, vaccines. No insurance or ID needed. Can also help in a crisis."
     },
     {
       "id": "reach-ashland",
       "name": "REACH Ashland Youth Center",
       "area": "San Leandro (Ashland)",
-      "kinds": ["health", "dropin", "jobs"],
+      "kinds": [
+        "health",
+        "dropin",
+        "jobs"
+      ],
       "address": "16335 E 14th St, San Leandro, CA",
-      "lat": 37.695440, "lon": -122.115115,
+      "lat": 37.69544,
+      "lon": -122.115115,
       "phone": "510-481-4551",
       "website": "https://www.reachashland.org",
       "checked": "2026-12-10",
       "open24h": false,
       "hoursText": "Call to check hours. Clinic: 510-481-4556.",
-      "minAge": 11, "maxAge": 24,
-      "fosterOnly": false, "minorsOnly": false,
+      "minAge": 11,
+      "maxAge": 24,
+      "fosterOnly": false,
+      "minorsOnly": false,
       "about": "Free doctor, dentist and counselor visits for young people, plus job and arts programs. Run by the county."
     },
     {
       "id": "rising-oaks",
       "name": "Rising Oaks (Fred Finch)",
       "area": "Oakland",
-      "kinds": ["housing"],
+      "kinds": [
+        "housing"
+      ],
       "address": "3840 Coolidge Ave, Oakland, CA",
-      "lat": 37.801036, "lon": -122.205881,
+      "lat": 37.801036,
+      "lon": -122.205881,
       "phone": "510-406-3076",
       "website": "https://www.fredfinch.org/rising-oaks",
       "checked": "2026-12-10",
       "open24h": false,
       "hoursText": "Apply by email: roapplicants@fredfinch.org.",
-      "minAge": 18, "maxAge": 24,
-      "fosterOnly": true, "minorsOnly": false,
+      "minAge": 18,
+      "maxAge": 24,
+      "fosterOnly": true,
+      "minorsOnly": false,
       "about": "30 studio apartments for young people who were in foster care or on probation, with therapy and life-skills help. Stay up to about 2 years."
     },
     {
       "id": "yep-oakland",
       "name": "Youth Employment Partnership (YEP)",
       "area": "Oakland",
-      "kinds": ["jobs", "housing"],
+      "kinds": [
+        "jobs",
+        "housing"
+      ],
       "address": "2300 International Blvd, Oakland, CA",
-      "lat": 37.783485, "lon": -122.235363,
+      "lat": 37.783485,
+      "lon": -122.235363,
       "phone": "510-533-3447",
       "website": "https://yep.org",
       "checked": "2026-12-10",
       "open24h": false,
       "hoursText": "Call to check hours.",
-      "minAge": 14, "maxAge": 24,
-      "fosterOnly": false, "minorsOnly": false,
+      "minAge": 14,
+      "maxAge": 24,
+      "fosterOnly": false,
+      "minorsOnly": false,
       "about": "Paid job training and help finishing school. Its Stable Futures program has housing for ages 18 to 24."
     },
     {
       "id": "spark-navigation",
       "name": "SPARK youth peer navigators",
       "area": "All of Alameda County",
-      "kinds": ["housing"],
+      "kinds": [
+        "housing"
+      ],
       "website": "https://health.alamedacountyca.gov/youth-homelessness/",
       "checked": "2026-12-10",
       "open24h": false,
       "hoursText": "They come to you. Ask Covenant House, 211 or your school to connect you.",
-      "minAge": 18, "maxAge": 24,
-      "fosterOnly": false, "minorsOnly": false,
+      "minAge": 18,
+      "maxAge": 24,
+      "fosterOnly": false,
+      "minorsOnly": false,
       "about": "A young person who has been there helps you find housing and services, wherever you are. You don't have to go through Coordinated Entry first."
     },
     {
       "id": "berkeley-hub",
       "name": "North County Housing Resource Center (Berkeley Hub)",
       "area": "Berkeley",
-      "kinds": ["housing", "benefits"],
+      "kinds": [
+        "housing",
+        "benefits"
+      ],
       "address": "2809 Telegraph Ave, Suite 202, Berkeley, CA",
-      "lat": 37.859246, "lon": -122.258840,
+      "lat": 37.859246,
+      "lon": -122.25884,
       "phone": "510-495-0131",
-      "checked": "2026-12-10",
+      "checked": "2026-12-29",
       "open24h": false,
-      "hoursText": "Monday to Saturday, 9 am to 5 pm. No appointment needed.",
-      "schedule": [{"days": [2, 3, 4, 5, 6, 7], "open": "09:00", "close": "17:00"}],
-      "minAge": 18, "maxAge": 120,
-      "fosterOnly": false, "minorsOnly": false,
-      "about": "Gets you on housing lists (Coordinated Entry) and helps with benefits. For all adults, not only youth."
+      "hoursText": "Monday & Friday 9 am to 5 pm; Tuesday to Thursday 9 am to 6 pm; Saturday drop-in 9 am to 12 pm (12 to 5 pm by appointment). Call to check.",
+      "schedule": [
+        {
+          "days": [
+            2,
+            6
+          ],
+          "open": "09:00",
+          "close": "17:00"
+        },
+        {
+          "days": [
+            3,
+            4,
+            5
+          ],
+          "open": "09:00",
+          "close": "18:00"
+        },
+        {
+          "days": [
+            7
+          ],
+          "open": "09:00",
+          "close": "12:00"
+        }
+      ],
+      "minAge": 18,
+      "maxAge": 120,
+      "fosterOnly": false,
+      "minorsOnly": false,
+      "about": "Gets you on housing lists (Coordinated Entry) and helps with benefits. For all adults, not only youth.",
+      "website": "https://www.bayareacs.org"
     },
     {
       "id": "ebclc",
       "name": "East Bay Community Law Center",
       "area": "Berkeley",
-      "kinds": ["legal", "id"],
+      "kinds": [
+        "legal",
+        "id"
+      ],
       "address": "2921 Adeline St, Berkeley, CA",
-      "lat": 37.855869, "lon": -122.268319,
+      "lat": 37.855869,
+      "lon": -122.268319,
       "phone": "510-548-4040",
       "website": "https://ebclc.org",
       "checked": "2026-12-10",
       "open24h": false,
       "hoursText": "By appointment, Monday to Friday, 9 am to 5 pm.",
-      "schedule": [{"days": [2, 3, 4, 5, 6], "open": "09:00", "close": "17:00"}],
-      "minAge": 0, "maxAge": 120,
-      "fosterOnly": false, "minorsOnly": false,
+      "schedule": [
+        {
+          "days": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "open": "09:00",
+          "close": "17:00"
+        }
+      ],
+      "minAge": 0,
+      "maxAge": 120,
+      "fosterOnly": false,
+      "minorsOnly": false,
       "about": "Free legal help if you are unhoused, like when your things or car are taken or you are told to move. Can help you get a free ID and birth certificate."
     },
     {
       "id": "dorothy-day-house",
       "name": "Dorothy Day House",
       "area": "Berkeley",
-      "kinds": ["food", "dropin"],
+      "kinds": [
+        "food",
+        "dropin"
+      ],
       "address": "1931 Center St, Berkeley, CA",
-      "lat": 37.870082, "lon": -122.271838,
+      "lat": 37.870082,
+      "lon": -122.271838,
       "phone": "510-705-1325",
       "website": "https://dorothydayhouse.org",
       "checked": "2026-12-10",
       "open24h": false,
       "hoursText": "Breakfast Monday to Saturday, 8:30 to 9:15 am. Lunch every day, 12:30 to 1:15 pm. Call to check.",
-      "schedule": [{"days": [2, 3, 4, 5, 6, 7], "open": "08:30", "close": "09:15"}, {"days": [1, 2, 3, 4, 5, 6, 7], "open": "12:30", "close": "13:15"}],
-      "minAge": 0, "maxAge": 120,
-      "fosterOnly": false, "minorsOnly": false,
+      "schedule": [
+        {
+          "days": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "open": "08:30",
+          "close": "09:15"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "open": "12:30",
+          "close": "13:15"
+        }
+      ],
+      "minAge": 0,
+      "maxAge": 120,
+      "fosterOnly": false,
+      "minorsOnly": false,
       "about": "Free meals, showers, laundry and lockers for people who are unhoused."
     },
     {
       "id": "svdp-oakland",
       "name": "St. Vincent de Paul Community Center",
       "area": "Oakland",
-      "kinds": ["dropin", "food"],
+      "kinds": [
+        "dropin",
+        "food"
+      ],
       "address": "2272 San Pablo Ave, Oakland, CA",
-      "lat": 37.813116, "lon": -122.273788,
+      "lat": 37.813116,
+      "lon": -122.273788,
       "phone": "510-638-7600",
       "website": "https://svdp-alameda.org",
       "checked": "2026-12-10",
       "open24h": false,
       "hoursText": "Showers and laundry Tuesday to Saturday, 9 am to 3 pm. Free lunch Tuesday to Saturday at 675 23rd St.",
-      "schedule": [{"days": [3, 4, 5, 6, 7], "open": "09:00", "close": "15:00"}],
-      "minAge": 0, "maxAge": 120,
-      "fosterOnly": false, "minorsOnly": false,
+      "schedule": [
+        {
+          "days": [
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "open": "09:00",
+          "close": "15:00"
+        }
+      ],
+      "minAge": 0,
+      "maxAge": 120,
+      "fosterOnly": false,
+      "minorsOnly": false,
       "about": "Hot showers, laundry, hygiene kits and clothes, no appointment. Free lunch nearby."
     },
     {
       "id": "centro-legal",
       "name": "Centro Legal de la Raza",
       "area": "Oakland (Fruitvale)",
-      "kinds": ["legal"],
-      "groups": ["immigrant"],
+      "kinds": [
+        "legal"
+      ],
+      "groups": [
+        "immigrant"
+      ],
       "address": "3400 E 12th St, Oakland, CA",
-      "lat": 37.776086, "lon": -122.223762,
+      "lat": 37.776086,
+      "lon": -122.223762,
       "phone": "510-437-1554",
       "website": "https://www.centrolegal.org",
       "checked": "2026-12-10",
       "open24h": false,
       "hoursText": "Call to check hours. Se habla español.",
-      "minAge": 0, "maxAge": 120,
-      "fosterOnly": false, "minorsOnly": false,
+      "minAge": 0,
+      "maxAge": 120,
+      "fosterOnly": false,
+      "minorsOnly": false,
       "about": "Free immigration legal help, including for young people who came to the US alone. Also helps renters and workers. Its youth program lost federal money in 2026, so it may have a wait."
     },
     {
       "id": "brighter-beginnings",
       "name": "Brighter Beginnings",
       "area": "Oakland",
-      "kinds": ["health"],
-      "groups": ["parenting"],
+      "kinds": [
+        "health"
+      ],
+      "groups": [
+        "parenting"
+      ],
       "phone": "510-437-8950",
       "website": "https://brighter-beginnings.org",
-      "checked": "2026-12-10",
+      "checked": "2026-12-29",
       "open24h": false,
       "hoursText": "Call to check hours and where to go.",
-      "minAge": 13, "maxAge": 25,
-      "fosterOnly": false, "minorsOnly": false,
-      "about": "Support for young parents and parents-to-be up to age 25 with kids up to 5: home visits, parenting groups, and help staying in school or work."
+      "minAge": 13,
+      "maxAge": 25,
+      "fosterOnly": false,
+      "minorsOnly": false,
+      "about": "Support for young parents and parents-to-be up to age 25 with kids up to 5: home visits, parenting groups, and help staying in school or work.",
+      "address": "2744 E 11th St, Oakland, CA 94601",
+      "lat": 37.78102,
+      "lon": -122.23026
     },
     {
       "id": "211",
       "name": "211 Alameda County",
       "area": "Phone and text, all county",
-      "kinds": ["sleep", "food", "health", "benefits", "dropin", "housing"],
+      "kinds": [
+        "sleep",
+        "food",
+        "health",
+        "benefits",
+        "dropin",
+        "housing"
+      ],
       "phone": "211",
       "website": "https://www.211alamedacounty.org",
-      "checked": "2026-12-10",
+      "checked": "2026-12-29",
       "open24h": true,
-      "hoursText": "24/7. Dial 211.",
-      "minAge": 0, "maxAge": 120,
-      "fosterOnly": false, "minorsOnly": false,
+      "hoursText": "24/7. Dial 211 (or 1-888-886-9660 from any phone).",
+      "minAge": 0,
+      "maxAge": 120,
+      "fosterOnly": false,
+      "minorsOnly": false,
       "about": "A real person who can find shelter beds, food and services anywhere in the county, day or night."
+    },
+    {
+      "id": "phoenix-rising",
+      "name": "Phoenix Rising Youth Home (Restorative Pathways)",
+      "area": "Oakland",
+      "kinds": [
+        "sleep",
+        "dropin",
+        "housing"
+      ],
+      "groups": [
+        "survivor"
+      ],
+      "phone": "888-339-7233",
+      "sms": "510-224-3049",
+      "website": "https://restorativepathways.org/phoenix-rising-youth-home",
+      "open24h": true,
+      "hoursText": "24/7 crisis line: 888-339-7233. Text: 510-224-3049. You can call or text for yourself.",
+      "minAge": 12,
+      "maxAge": 17,
+      "fosterOnly": false,
+      "minorsOnly": true,
+      "about": "12-bed staffed emergency youth home in Oakland for teens ages 12 to 17 who don't have a safe place to stay. Free, voluntary, and confidential location.",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "save-fremont",
+      "name": "SAVE (Fremont)",
+      "area": "Fremont",
+      "kinds": [
+        "sleep",
+        "housing",
+        "legal"
+      ],
+      "groups": [
+        "survivor"
+      ],
+      "phone": "510-794-6055",
+      "website": "https://save-dv.org",
+      "open24h": true,
+      "hoursText": "24/7 hotline, free. Call and they'll tell you where to go.",
+      "minAge": 0,
+      "maxAge": 120,
+      "fosterOnly": false,
+      "minorsOnly": false,
+      "about": "Domestic violence safe house, emergency shelter, housing help, counseling and restraining order support in Fremont and South Alameda County.",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "abode-hayward",
+      "name": "Abode Services (Project Independence)",
+      "area": "Hayward",
+      "kinds": [
+        "housing"
+      ],
+      "address": "1061 A St, Hayward, CA 94541",
+      "lat": 37.67465,
+      "lon": -122.08378,
+      "phone": "510-657-7409",
+      "website": "https://abode.org",
+      "open24h": false,
+      "hoursText": "Call 510-657-7409 (ask for Project Independence, ext. 758) to check hours and openings.",
+      "minAge": 18,
+      "maxAge": 25,
+      "fosterOnly": true,
+      "minorsOnly": false,
+      "about": "Subsidized transitional housing (up to 3 years) and housing navigation in South and East Alameda County for former foster youth.",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "acbh-access",
+      "name": "Alameda County Mental Health & Substance Use (ACCESS)",
+      "area": "All of Alameda County",
+      "kinds": [
+        "health"
+      ],
+      "phone": "1-800-491-9099",
+      "website": "https://www.acbhcs.org",
+      "open24h": true,
+      "hoursText": "24/7, free. Crisis support line also available 24/7 at 1-800-309-2131.",
+      "minAge": 0,
+      "maxAge": 120,
+      "fosterOnly": false,
+      "minorsOnly": false,
+      "about": "County line connecting you to free counseling, mental health care, and substance use support across Alameda County, including youth services for ages 16 to 24.",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "trust-health-oakland",
+      "name": "Trust Health Center, Oakland",
+      "area": "Oakland",
+      "kinds": [
+        "health"
+      ],
+      "address": "386 14th St, Oakland, CA 94612",
+      "lat": 37.80421,
+      "lon": -122.27158,
+      "phone": "510-210-5050",
+      "website": "https://www.lifelongmedical.org",
+      "open24h": false,
+      "hoursText": "Weekdays. Call to check walk-in and clinic hours.",
+      "minAge": 18,
+      "maxAge": 120,
+      "fosterOnly": false,
+      "minorsOnly": false,
+      "about": "Primary medical care, mental health care, and case management designed for unhoused adults in Oakland. Doctors and therapists here can also fill out CalFresh work-exemption forms.",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "berkeley-trust-health",
+      "name": "Berkeley Trust Health Center (LifeLong)",
+      "area": "Berkeley",
+      "kinds": [
+        "health"
+      ],
+      "address": "830 University Ave, Berkeley, CA 94710",
+      "lat": 37.86739,
+      "lon": -122.29747,
+      "phone": "510-981-4000",
+      "website": "https://www.lifelongmedical.org",
+      "open24h": false,
+      "hoursText": "Weekdays. Call to check walk-in and clinic hours.",
+      "minAge": 18,
+      "maxAge": 120,
+      "fosterOnly": false,
+      "minorsOnly": false,
+      "about": "Medical care, mental health support, and care navigation for unhoused people in Berkeley and North County.",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "alameda-ilp",
+      "name": "Alameda County Independent Living Program (ILP)",
+      "area": "All of Alameda County",
+      "kinds": [
+        "jobs",
+        "housing",
+        "benefits"
+      ],
+      "phone": "510-667-7696",
+      "website": "https://www.acgov.org/ilsp/",
+      "open24h": false,
+      "hoursText": "Weekdays. Call to sign up or check workshops.",
+      "minAge": 14,
+      "maxAge": 21,
+      "fosterOnly": true,
+      "minorsOnly": false,
+      "about": "Free help with jobs, school, housing, money skills and getting ready to live on your own for current and former foster youth ages 14 to 21 in Alameda County.",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "transgender-law-center",
+      "name": "Transgender Law Center",
+      "area": "Oakland",
+      "kinds": [
+        "legal",
+        "id"
+      ],
+      "groups": [
+        "trans",
+        "lgbtq"
+      ],
+      "phone": "510-587-9696",
+      "website": "https://transgenderlawcenter.org",
+      "open24h": false,
+      "hoursText": "Leave a message or submit a helpdesk question online.",
+      "minAge": 0,
+      "maxAge": 120,
+      "fosterOnly": false,
+      "minorsOnly": false,
+      "about": "Free legal information and helpdesk for trans and gender-nonconforming people, including ID name and gender marker changes, housing rights, and immigration.",
+      "checked": "2026-12-29"
     },
     {
       "id": "sf-larkin-street",
       "name": "Larkin Street Youth Services",
       "area": "San Francisco (Tenderloin)",
       "county": "sf",
-      "kinds": ["sleep", "food", "health", "dropin", "housing", "jobs", "id"],
+      "kinds": [
+        "sleep",
+        "food",
+        "health",
+        "dropin",
+        "housing",
+        "jobs",
+        "id"
+      ],
       "address": "134 Golden Gate Ave, San Francisco, CA 94102",
       "lat": 37.782247,
       "lon": -122.412994,
       "phone": "415-673-0911",
       "website": "https://larkinstreetyouth.org/drop-in/",
       "open24h": false,
-      "hoursText": "Walk in Monday to Friday, 10 am to 12 pm. Appointments Monday to Friday, 1 to 4 pm. Breakfast 9 to 10 am, lunch 12 to 1 pm. Call to check.",
-      "schedule": [{"days": [2, 3, 4, 5, 6], "open": "10:00", "close": "12:00"}, {"days": [2, 3, 4, 5, 6], "open": "13:00", "close": "16:00"}],
+      "hoursText": "Breakfast 9 to 10 am, walk-in 10 am to 12 pm, lunch 12 to 1 pm, appointments 1 to 4 pm (Mon to Fri). 24/7 urgent helpline: 1-800-669-6196. Call to check.",
+      "schedule": [
+        {
+          "days": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "open": "09:00",
+          "close": "16:00"
+        }
+      ],
       "minAge": 18,
       "maxAge": 24,
       "fosterOnly": false,
       "minorsOnly": false,
-      "about": "Drop-in for ages 18 to 24 with free meals, showers, laundry, nap pods and computers. One of the youth doors to San Francisco's housing list (ask for extension 456), and the way into the Lark Inn youth shelter. Also help with ID, jobs, GED and counseling.",
-      "checked": "2026-12-11"
+      "about": "Drop-in for ages 18 to 24 (and 25 to 27 if you used SF homeless services before) with free meals, showers, laundry, nap pods and computers. One of the youth doors to San Francisco's housing list (ask for extension 456), and the way into the Lark Inn youth shelter. Also help with ID, jobs, GED and counseling.",
+      "checked": "2026-12-29"
     },
     {
       "id": "sf-lyric",
       "name": "LYRIC Center for LGBTQQ+ Youth",
       "area": "San Francisco (Castro)",
       "county": "sf",
-      "kinds": ["dropin", "housing", "id"],
-      "groups": ["lgbtq", "trans"],
+      "kinds": [
+        "dropin",
+        "housing",
+        "id"
+      ],
+      "groups": [
+        "lgbtq",
+        "trans"
+      ],
       "address": "127 Collingwood St, San Francisco, CA 94114",
       "lat": 37.760389,
       "lon": -122.435758,
@@ -494,7 +1018,18 @@
       "website": "https://www.sf.gov/location--lyric-center-lgbtqq-youth-access-point",
       "open24h": false,
       "hoursText": "Drop in Monday to Thursday, 10 am to 4 pm. Friday by appointment. Ask for extension 177, or try 415-322-9048. Call to check.",
-      "schedule": [{"days": [2, 3, 4, 5], "open": "10:00", "close": "16:00"}],
+      "schedule": [
+        {
+          "days": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "open": "10:00",
+          "close": "16:00"
+        }
+      ],
       "minAge": 18,
       "maxAge": 24,
       "fosterOnly": false,
@@ -507,50 +1042,84 @@
       "name": "SF LGBT Center youth access point",
       "area": "San Francisco (Market St)",
       "county": "sf",
-      "kinds": ["housing", "id"],
-      "groups": ["lgbtq", "trans"],
+      "kinds": [
+        "housing",
+        "id"
+      ],
+      "groups": [
+        "lgbtq",
+        "trans"
+      ],
       "address": "1800 Market St, San Francisco, CA 94102",
       "lat": 37.771651,
       "lon": -122.424116,
       "phone": "415-865-5612",
       "website": "https://www.sf.gov/location--sf-lgbt-center-access-point",
       "open24h": false,
-      "hoursText": "Monday to Thursday, 10 am to 6 pm. Closed Dec 24 to Jan 1. Call to check.",
-      "schedule": [{"days": [2, 3, 4, 5], "open": "10:00", "close": "18:00"}],
+      "hoursText": "Monday to Thursday, 10 am to 6 pm. Call to check.",
+      "schedule": [
+        {
+          "days": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "open": "10:00",
+          "close": "18:00"
+        }
+      ],
       "minAge": 18,
       "maxAge": 24,
       "fosterOnly": false,
       "minorsOnly": false,
       "about": "Get on San Francisco's youth housing and shelter list here. They also help with a California ID and a Social Security card.",
-      "checked": "2026-12-11"
+      "checked": "2026-12-29"
     },
     {
       "id": "sf-3rd-street-access",
       "name": "3rd Street Youth Center youth access point",
       "area": "San Francisco (Bayview)",
       "county": "sf",
-      "kinds": ["housing", "id"],
+      "kinds": [
+        "housing",
+        "id"
+      ],
       "address": "5688 3rd St, San Francisco, CA 94124",
       "lat": 37.72639,
       "lon": -122.393666,
       "phone": "415-713-5952",
       "website": "https://www.sf.gov/location--3rd-street-youth-center-and-clinic-access-point",
       "open24h": false,
-      "hoursText": "Monday to Friday, 9:30 am to 5 pm. Closed Dec 23 to 28, Dec 31 and Jan 1. Call to check.",
-      "schedule": [{"days": [2, 3, 4, 5, 6], "open": "09:30", "close": "17:00"}],
+      "hoursText": "Monday to Friday, 9:30 am to 5 pm. Call to check.",
+      "schedule": [
+        {
+          "days": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "open": "09:30",
+          "close": "17:00"
+        }
+      ],
       "minAge": 18,
       "maxAge": 24,
       "fosterOnly": false,
       "minorsOnly": false,
       "about": "Get on San Francisco's youth housing and shelter list here. They also help with a California ID and a Social Security card.",
-      "checked": "2026-12-11"
+      "checked": "2026-12-29"
     },
     {
       "id": "sf-3rd-street-clinic",
       "name": "3rd Street Youth Clinic",
       "area": "San Francisco (Bayview)",
       "county": "sf",
-      "kinds": ["health"],
+      "kinds": [
+        "health"
+      ],
       "address": "1728 Bancroft Ave, San Francisco, CA 94124",
       "lat": 37.7267,
       "lon": -122.394533,
@@ -558,7 +1127,19 @@
       "website": "https://www.sf.gov/location--3rd-street-youth-clinic",
       "open24h": false,
       "hoursText": "Monday to Friday, 1 to 5 pm. Call to check.",
-      "schedule": [{"days": [2, 3, 4, 5, 6], "open": "13:00", "close": "17:00"}],
+      "schedule": [
+        {
+          "days": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "open": "13:00",
+          "close": "17:00"
+        }
+      ],
       "minAge": 12,
       "maxAge": 24,
       "fosterOnly": false,
@@ -571,12 +1152,17 @@
       "name": "GLIDE Young Adult Health and Wellness Center",
       "area": "San Francisco (Tenderloin)",
       "county": "sf",
-      "kinds": ["dropin", "health", "housing", "jobs"],
+      "kinds": [
+        "dropin",
+        "health",
+        "housing",
+        "jobs"
+      ],
       "address": "888 Post St, San Francisco, CA 94109",
       "lat": 37.78741,
       "lon": -122.416498,
       "phone": "415-674-6242",
-      "website": "https://www.glide.org/?p=56943",
+      "website": "https://www.glide.org/",
       "open24h": true,
       "hoursText": "Open 24/7. Opened in 2026, so call first to ask how to get in.",
       "minAge": 18,
@@ -584,35 +1170,52 @@
       "fosterOnly": false,
       "minorsOnly": false,
       "about": "For young adults with no stable home. Showers, laundry, storage, clothes, computers and mail. Staff help with health, counseling, jobs, school, and getting a youth shelter bed or housing.",
-      "checked": "2026-12-11"
+      "checked": "2026-12-29"
     },
     {
       "id": "sf-huckleberry-health",
       "name": "Huckleberry Youth Health Center",
       "area": "San Francisco (Haight)",
       "county": "sf",
-      "kinds": ["dropin", "health"],
+      "kinds": [
+        "dropin",
+        "health"
+      ],
       "address": "555 Cole St, San Francisco, CA 94117",
       "lat": 37.770006,
       "lon": -122.450407,
       "phone": "415-386-9398",
       "website": "https://www.huckleberryyouth.org/huckleberryyouthhealthcenter/",
       "open24h": false,
-      "hoursText": "Monday to Friday, 9 am to 5 pm. The city planned to close the clinic in 2026, so call first.",
-      "schedule": [{"days": [2, 3, 4, 5, 6], "open": "09:00", "close": "17:00"}],
-      "minAge": 16,
+      "hoursText": "Monday to Friday, 9 am to 5 pm. Call first to check hours.",
+      "schedule": [
+        {
+          "days": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "open": "09:00",
+          "close": "17:00"
+        }
+      ],
+      "minAge": 12,
       "maxAge": 24,
       "fosterOnly": false,
       "minorsOnly": false,
       "about": "Drop in for clothes, shoes, hygiene items and snacks, and help from a case manager. Also counseling.",
-      "checked": "2026-12-11"
+      "checked": "2026-12-29"
     },
     {
       "id": "sf-huckleberry-house",
       "name": "Huckleberry House",
       "area": "San Francisco (Haight)",
       "county": "sf",
-      "kinds": ["sleep"],
+      "kinds": [
+        "sleep"
+      ],
       "address": "1292 Page St, San Francisco, CA 94117",
       "lat": 37.771779,
       "lon": -122.442089,
@@ -632,8 +1235,13 @@
       "name": "Dimensions Clinic",
       "area": "San Francisco (Castro)",
       "county": "sf",
-      "kinds": ["health"],
-      "groups": ["lgbtq", "trans"],
+      "kinds": [
+        "health"
+      ],
+      "groups": [
+        "lgbtq",
+        "trans"
+      ],
       "address": "3850 17th St, San Francisco, CA 94114",
       "lat": 37.762983,
       "lon": -122.431878,
@@ -653,7 +1261,9 @@
       "name": "GLIDE free meals",
       "area": "San Francisco (Tenderloin)",
       "county": "sf",
-      "kinds": ["food"],
+      "kinds": [
+        "food"
+      ],
       "address": "330 Ellis St, San Francisco, CA 94102",
       "lat": 37.785327,
       "lon": -122.411717,
@@ -661,20 +1271,62 @@
       "website": "https://www.glide.org/programs/daily-free-meals/",
       "open24h": false,
       "hoursText": "Every day: breakfast 7:30 to 9 am, lunch 11:30 am to 1 pm, dinner 3:30 to 5 pm. Call to check.",
-      "schedule": [{"days": [1, 2, 3, 4, 5, 6, 7], "open": "11:30", "close": "13:00"}, {"days": [1, 2, 3, 4, 5, 6, 7], "open": "15:30", "close": "17:00"}],
+      "schedule": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "open": "07:30",
+          "close": "09:00"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "open": "11:30",
+          "close": "13:00"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "open": "15:30",
+          "close": "17:00"
+        }
+      ],
       "minAge": 0,
       "maxAge": 120,
       "fosterOnly": false,
       "minorsOnly": false,
       "about": "Free hot meals for anyone. No questions asked. Just show up.",
-      "checked": "2026-12-11"
+      "checked": "2026-12-29"
     },
     {
       "id": "sf-st-anthonys-dining",
       "name": "St. Anthony's Dining Room",
       "area": "San Francisco (Tenderloin)",
       "county": "sf",
-      "kinds": ["food"],
+      "kinds": [
+        "food"
+      ],
       "address": "121 Golden Gate Ave, San Francisco, CA 94102",
       "lat": 37.781848,
       "lon": -122.41256,
@@ -682,20 +1334,48 @@
       "website": "https://www.stanthonysf.org/services/dining-room/",
       "open24h": false,
       "hoursText": "Every day. Breakfast from 7 am. Lunch 10 am to 1:30 pm. Hot meal to go at 2 pm on weekdays.",
-      "schedule": [{"days": [1, 2, 3, 4, 5, 6, 7], "open": "10:00", "close": "13:30"}],
+      "schedule": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "open": "07:00",
+          "close": "13:30"
+        },
+        {
+          "days": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "open": "14:00",
+          "close": "14:30"
+        }
+      ],
       "minAge": 0,
       "maxAge": 120,
       "fosterOnly": false,
       "minorsOnly": false,
       "about": "Free hot meals every day. Eat there or take some meals to go. No ID needed.",
-      "checked": "2026-12-11"
+      "checked": "2026-12-29"
     },
     {
       "id": "sf-st-anthonys-hygiene",
       "name": "St. Anthony's showers, laundry and clinic",
       "area": "San Francisco (Tenderloin)",
       "county": "sf",
-      "kinds": ["dropin", "health"],
+      "kinds": [
+        "dropin",
+        "health"
+      ],
       "address": "150 Golden Gate Ave, San Francisco, CA 94102",
       "lat": 37.782217,
       "lon": -122.413228,
@@ -703,7 +1383,25 @@
       "website": "https://www.stanthonysf.org/services/hygiene-hub/",
       "open24h": false,
       "hoursText": "Showers and laundry Monday, Tuesday, Thursday and Friday 7:30 am to 3:30 pm, Wednesday 7:30 am to 12 pm. Sign up from 6 am at 133 Golden Gate Ave. Clinic on weekdays.",
-      "schedule": [{"days": [2, 3, 5, 6], "open": "07:30", "close": "15:30"}, {"days": [4], "open": "07:30", "close": "12:00"}],
+      "schedule": [
+        {
+          "days": [
+            2,
+            3,
+            5,
+            6
+          ],
+          "open": "07:30",
+          "close": "15:30"
+        },
+        {
+          "days": [
+            4
+          ],
+          "open": "07:30",
+          "close": "12:00"
+        }
+      ],
       "minAge": 18,
       "maxAge": 120,
       "fosterOnly": false,
@@ -716,7 +1414,10 @@
       "name": "SF-Marin Food Bank food finder",
       "area": "Phone and web, all of San Francisco",
       "county": "sf",
-      "kinds": ["food", "benefits"],
+      "kinds": [
+        "food",
+        "benefits"
+      ],
       "phone": "415-282-1900",
       "website": "https://foodlocator.sfmfoodbank.org/",
       "open24h": false,
@@ -733,7 +1434,11 @@
       "name": "SF Human Services Agency",
       "area": "San Francisco (Mission St)",
       "county": "sf",
-      "kinds": ["benefits", "food", "health"],
+      "kinds": [
+        "benefits",
+        "food",
+        "health"
+      ],
       "address": "1460 Mission St, San Francisco, CA 94103",
       "lat": 37.77477,
       "lon": -122.416689,
@@ -741,7 +1446,19 @@
       "website": "https://www.sfhsa.org/about/locations",
       "open24h": false,
       "hoursText": "Monday to Friday, 8 am to 5 pm. Walk-ins welcome. Apply online any time at BenefitsCal.",
-      "schedule": [{"days": [2, 3, 4, 5, 6], "open": "08:00", "close": "17:00"}],
+      "schedule": [
+        {
+          "days": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "open": "08:00",
+          "close": "17:00"
+        }
+      ],
       "minAge": 18,
       "maxAge": 120,
       "fosterOnly": false,
@@ -754,27 +1471,50 @@
       "name": "California DMV, San Francisco (free ID)",
       "area": "San Francisco (Fell St)",
       "county": "sf",
-      "kinds": ["id"],
+      "kinds": [
+        "id"
+      ],
       "address": "1377 Fell St, San Francisco, CA 94117",
       "lat": 37.773333,
       "lon": -122.440471,
       "website": "https://www.dmv.ca.gov/portal/field-office/san-francisco/",
       "open24h": false,
       "hoursText": "Monday, Tuesday, Thursday and Friday 8 am to 5 pm. Wednesday 9 am to 5 pm. Book an appointment online.",
-      "schedule": [{"days": [2, 3, 5, 6], "open": "08:00", "close": "17:00"}, {"days": [4], "open": "09:00", "close": "17:00"}],
-      "minAge": 16,
+      "schedule": [
+        {
+          "days": [
+            2,
+            3,
+            5,
+            6
+          ],
+          "open": "08:00",
+          "close": "17:00"
+        },
+        {
+          "days": [
+            4
+          ],
+          "open": "09:00",
+          "close": "17:00"
+        }
+      ],
+      "minAge": 0,
       "maxAge": 120,
       "fosterOnly": false,
       "minorsOnly": false,
       "about": "A state ID card is free if you are experiencing homelessness. Bring a DL 933 form signed by a shelter or a youth access point, plus proof of who you are.",
-      "checked": "2026-12-11"
+      "checked": "2026-12-29"
     },
     {
       "id": "sf-baylegal",
       "name": "Bay Area Legal Aid, San Francisco",
       "area": "San Francisco (Market St)",
       "county": "sf",
-      "kinds": ["legal", "benefits"],
+      "kinds": [
+        "legal",
+        "benefits"
+      ],
       "address": "1800 Market St, 3rd Floor, San Francisco, CA 94102",
       "lat": 37.771651,
       "lon": -122.424116,
@@ -782,7 +1522,30 @@
       "website": "https://baylegal.org/resources/san-francisco-county-office/",
       "open24h": false,
       "hoursText": "Monday to Friday, 9 am to 12 pm and 1 to 5 pm. Free advice line: 800-551-5554.",
-      "schedule": [{"days": [2, 3, 4, 5, 6], "open": "09:00", "close": "12:00"}, {"days": [2, 3, 4, 5, 6], "open": "13:00", "close": "17:00"}],
+      "schedule": [
+        {
+          "days": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "open": "09:00",
+          "close": "12:00"
+        },
+        {
+          "days": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "open": "13:00",
+          "close": "17:00"
+        }
+      ],
       "minAge": 18,
       "maxAge": 120,
       "fosterOnly": false,
@@ -795,7 +1558,10 @@
       "name": "Homeless Advocacy Project",
       "area": "San Francisco (Civic Center)",
       "county": "sf",
-      "kinds": ["legal", "benefits"],
+      "kinds": [
+        "legal",
+        "benefits"
+      ],
       "address": "125 Hyde St, San Francisco, CA 94102",
       "lat": 37.781971,
       "lon": -122.41592,
@@ -803,7 +1569,18 @@
       "website": "https://www.sfbar.org/jdc/jdc-legal-services-programs/hap/",
       "open24h": false,
       "hoursText": "New clients drop in Tuesday to Friday, 1 to 3 pm.",
-      "schedule": [{"days": [3, 4, 5, 6], "open": "13:00", "close": "15:00"}],
+      "schedule": [
+        {
+          "days": [
+            3,
+            4,
+            5,
+            6
+          ],
+          "open": "13:00",
+          "close": "15:00"
+        }
+      ],
       "minAge": 18,
       "maxAge": 120,
       "fosterOnly": false,
@@ -816,25 +1593,40 @@
       "name": "La Casa de las Madres",
       "area": "San Francisco",
       "county": "sf",
-      "kinds": ["sleep", "dropin", "housing"],
-      "groups": ["survivor"],
+      "kinds": [
+        "sleep",
+        "dropin",
+        "housing"
+      ],
+      "groups": [
+        "survivor"
+      ],
       "phone": "877-503-1850",
       "website": "https://www.lacasa.org/",
       "open24h": true,
-      "hoursText": "24/7 hotline, free. Teen line: 877-923-0700. Drop-in Monday to Friday, 8:30 am to 5 pm. Call and they'll tell you where to go.",
-      "minAge": 18,
+      "hoursText": "24/7 hotline, free. Teen line: 877-923-0700. Text 415-200-3575 (Mon to Fri, 8:30 am to 5 pm). Drop-in Mon to Fri, 8:30 am to 5 pm. Call and they'll tell you where to go.",
+      "minAge": 12,
       "maxAge": 120,
       "fosterOnly": false,
       "minorsOnly": false,
       "about": "Help if someone is hurting you at home or in a relationship. Call to ask about a safe shelter. The drop-in has peer counseling, toiletries and mail.",
-      "checked": "2026-12-11"
+      "checked": "2026-12-29",
+      "sms": "415-200-3575"
     },
     {
       "id": "sf-211",
       "name": "211 Bay Area",
       "area": "Phone and text, all of San Francisco",
       "county": "sf",
-      "kinds": ["sleep", "food", "health", "benefits", "housing", "jobs", "legal"],
+      "kinds": [
+        "sleep",
+        "food",
+        "health",
+        "benefits",
+        "housing",
+        "jobs",
+        "legal"
+      ],
       "phone": "211",
       "sms": "898211",
       "website": "https://211bayarea.org/",
@@ -852,7 +1644,9 @@
       "name": "New Door Ventures",
       "area": "San Francisco (Mission)",
       "county": "sf",
-      "kinds": ["jobs"],
+      "kinds": [
+        "jobs"
+      ],
       "address": "3221 20th St, San Francisco, CA 94110",
       "lat": 37.758826,
       "lon": -122.413031,
@@ -860,12 +1654,234 @@
       "website": "https://www.newdoor.org/",
       "open24h": false,
       "hoursText": "Apply online or call.",
-      "minAge": 16,
+      "minAge": 17,
       "maxAge": 24,
       "fosterOnly": false,
       "minorsOnly": false,
-      "about": "Paid 6-month internships, help finding a job, and GED or HiSET classes for young people out of school or work.",
-      "checked": "2026-12-11"
+      "about": "Paid 6-month internships, help finding a job, and GED or HiSET classes for young people ages 17 to 24 out of school or work. Requires US work authorization.",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "sf-homeless-prenatal",
+      "name": "Homeless Prenatal Program",
+      "area": "San Francisco (Mission)",
+      "county": "sf",
+      "kinds": [
+        "housing",
+        "health",
+        "dropin"
+      ],
+      "groups": [
+        "parenting"
+      ],
+      "address": "2500 18th St, San Francisco, CA 94110",
+      "lat": 37.76238,
+      "lon": -122.40844,
+      "phone": "415-546-6756",
+      "website": "https://www.homelessprenatal.org",
+      "open24h": false,
+      "hoursText": "Monday to Friday, 9 am to 5 pm. Call first to check drop-in hours.",
+      "schedule": [
+        {
+          "days": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "open": "09:00",
+          "close": "17:00"
+        }
+      ],
+      "minAge": 13,
+      "maxAge": 120,
+      "fosterOnly": false,
+      "minorsOnly": false,
+      "about": "Support for pregnant people and parents with young children: baby supplies, shelter referrals, housing navigation, benefits help, and prenatal care.",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "sf-mission-action",
+      "name": "Mission Action (was Dolores Street)",
+      "area": "San Francisco (Mission)",
+      "county": "sf",
+      "kinds": [
+        "legal",
+        "housing",
+        "sleep"
+      ],
+      "groups": [
+        "immigrant"
+      ],
+      "address": "2101 Mission St, San Francisco, CA 94110",
+      "lat": 37.76321,
+      "lon": -122.41937,
+      "phone": "415-282-6209",
+      "website": "https://missionaction.org",
+      "open24h": false,
+      "hoursText": "Call to check hours. Housing access point (2645 Mission St): Mon to Fri, 9 am to 3:30 pm, 415-857-7762. Se habla español.",
+      "minAge": 18,
+      "maxAge": 120,
+      "fosterOnly": false,
+      "minorsOnly": false,
+      "about": "Free immigration legal help, tenant defense, shelter programs, and a housing access point in the Mission.",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "sf-legal-services-children",
+      "name": "Legal Services for Children",
+      "area": "San Francisco (Downtown)",
+      "county": "sf",
+      "kinds": [
+        "legal"
+      ],
+      "groups": [
+        "immigrant"
+      ],
+      "address": "870 Market St, Suite 356, San Francisco, CA 94102",
+      "lat": 37.78512,
+      "lon": -122.40668,
+      "phone": "415-863-3762",
+      "website": "https://www.lsc-sf.org",
+      "open24h": false,
+      "hoursText": "Weekdays. Call for free youth legal intake.",
+      "minAge": 0,
+      "maxAge": 21,
+      "fosterOnly": false,
+      "minorsOnly": false,
+      "about": "Free lawyers and social workers for youth up to age 21: immigration (SIJS & deportation defense), guardianship, foster care, and school rights.",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "sf-trans-thrive",
+      "name": "Trans:Thrive (SF Community Health Center)",
+      "area": "San Francisco (Nob Hill)",
+      "county": "sf",
+      "kinds": [
+        "dropin",
+        "food",
+        "health",
+        "housing"
+      ],
+      "groups": [
+        "trans",
+        "lgbtq"
+      ],
+      "address": "1460 Pine St, San Francisco, CA 94109",
+      "lat": 37.78971,
+      "lon": -122.41986,
+      "phone": "415-292-3415",
+      "website": "https://sfcommunityhealth.org",
+      "open24h": false,
+      "hoursText": "Drop-in Monday to Friday, 2 to 4:30 pm. Call to check.",
+      "schedule": [
+        {
+          "days": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "open": "14:00",
+          "close": "16:30"
+        }
+      ],
+      "minAge": 13,
+      "maxAge": 120,
+      "fosterOnly": false,
+      "minorsOnly": false,
+      "about": "Drop-in center for trans and gender-nonconforming people of all ages: lunch, clothing closet, hormone care, case management, and emergency hotel/housing referrals.",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "sf-diamond-shelter",
+      "name": "Diamond Youth Shelter (Larkin Street)",
+      "area": "San Francisco (Haight)",
+      "county": "sf",
+      "kinds": [
+        "sleep"
+      ],
+      "address": "536 Central Ave, San Francisco, CA 94117",
+      "lat": 37.77455,
+      "lon": -122.44457,
+      "phone": "415-567-1020",
+      "website": "https://larkinstreetyouth.org",
+      "open24h": true,
+      "hoursText": "24/7. Call any time.",
+      "minAge": 12,
+      "maxAge": 17,
+      "fosterOnly": false,
+      "minorsOnly": true,
+      "about": "Emergency shelter and support for teens under 18 in San Francisco, run by Larkin Street Youth Services.",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "sf-bhac",
+      "name": "SF Behavioral Health Access Center",
+      "area": "All of San Francisco",
+      "county": "sf",
+      "kinds": [
+        "health"
+      ],
+      "phone": "888-246-3333",
+      "website": "https://www.sf.gov/departments/department-public-health/behavioral-health-services",
+      "open24h": true,
+      "hoursText": "24/7, free. Mobile crisis team: 628-217-7000. SF Suicide Prevention: 415-781-0500.",
+      "minAge": 0,
+      "maxAge": 120,
+      "fosterOnly": false,
+      "minorsOnly": false,
+      "about": "24/7 city helpline for mental health care, counseling, and substance use treatment anywhere in San Francisco.",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "sf-glide-walkin",
+      "name": "GLIDE Walk-In Center (ID & papers)",
+      "area": "San Francisco (Tenderloin)",
+      "county": "sf",
+      "kinds": [
+        "id",
+        "dropin"
+      ],
+      "address": "330 Ellis St, San Francisco, CA 94102",
+      "lat": 37.78533,
+      "lon": -122.41172,
+      "phone": "415-674-6012",
+      "website": "https://www.glide.org/",
+      "open24h": false,
+      "hoursText": "Weekdays. Call to check drop-in hours for ID vouchers and birth certificates.",
+      "minAge": 18,
+      "maxAge": 120,
+      "fosterOnly": false,
+      "minorsOnly": false,
+      "about": "Helps unhoused San Francisco residents get free California DMV ID vouchers (DL 933), birth certificates, crisis support, and housing navigation.",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "sf-city-id",
+      "name": "SF City ID Card",
+      "area": "San Francisco (Civic Center)",
+      "county": "sf",
+      "kinds": [
+        "id"
+      ],
+      "groups": [
+        "immigrant"
+      ],
+      "address": "1 Dr Carlton B Goodlett Pl, Room 160, San Francisco, CA 94102",
+      "lat": 37.77926,
+      "lon": -122.41927,
+      "website": "https://www.sf.gov/get-sf-city-id-card",
+      "open24h": false,
+      "hoursText": "Book an appointment online at sf.gov. Located at City Hall, Room 160.",
+      "minAge": 0,
+      "maxAge": 120,
+      "fosterOnly": false,
+      "minorsOnly": false,
+      "about": "San Francisco municipal photo ID available to residents of any immigration status. Free if you are experiencing homelessness.",
+      "checked": "2026-12-29"
     }
   ]
 }
